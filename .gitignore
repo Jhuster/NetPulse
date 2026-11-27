@@ -2,3 +2,6 @@
 .build/
 release/*.app/
 release/*.zip
+
+xcuserdata/
+/NetPulse.xcodeproj/Signing.local.xcconfig

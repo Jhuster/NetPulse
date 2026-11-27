@@ -13,7 +13,7 @@ import SwiftUI
         let configuration = WKWebViewConfiguration()
         configuration.websiteDataStore = .nonPersistent()
         configuration.preferences.javaScriptCanOpenWindowsAutomatically = false
-        webView = WKWebView(frame: NSRect(x: 0, y: 0, width: 4, height: 4), configuration: configuration)
+        webView = WKWebView(frame: CGRect(x: 0, y: 0, width: 4, height: 4), configuration: configuration)
         super.init()
         configuration.userContentController.add(self, name: "speed")
         webView.navigationDelegate = self
@@ -53,6 +53,7 @@ import SwiftUI
     }
 }
 
+#if os(macOS)
 struct SpeedWebHost: NSViewRepresentable {
     let engine: SpeedWebEngine?
     func makeNSView(context: Context) -> NSView { NSView() }
@@ -62,3 +63,22 @@ struct SpeedWebHost: NSViewRepresentable {
         } else { view.subviews.forEach { $0.removeFromSuperview() } }
     }
 }
+#else
+struct SpeedWebHost: UIViewRepresentable {
+    let engine: SpeedWebEngine?
+
+    func makeUIView(context: Context) -> UIView { UIView() }
+
+    func updateUIView(_ view: UIView, context: Context) {
+        if let web = engine?.webView {
+            guard web.superview !== view else { return }
+            view.subviews.forEach { $0.removeFromSuperview() }
+            view.addSubview(web)
+            web.frame = view.bounds
+            web.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        } else {
+            view.subviews.forEach { $0.removeFromSuperview() }
+        }
+    }
+}
+#endif

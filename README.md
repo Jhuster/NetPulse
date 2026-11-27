@@ -2,7 +2,17 @@
 
 网络排障工具，提供质量监测、路径诊断、测速与本机网络信息，结果可保存为本地 CSV。
 
-**0.1 Preview · 当前支持 macOS 14+**。未来可能支持 Windows、Android 和 iOS。
+**0.1 Preview · macOS 14+ / iPhone（iOS 17+）**
+
+## iPhone 预览版
+
+用 Xcode 打开 `NetPulse.xcodeproj`，选择 `NetPulse-iOS` scheme 和 iPhone 模拟器后运行。连接真机时，在 Signing & Capabilities 选择开发团队，必要时填写该团队可用的 Bundle Identifier。也可在本地的 `NetPulse.xcodeproj/Signing.local.xcconfig` 设置 `DEVELOPMENT_TEAM`，该文件由 Git 忽略。
+
+- **质量监测**：对域名、IPv4 或 IPv6 地址发起 ICMP Echo，显示最近 60 次的丢包率、平均 RTT、抖动和时延曲线。
+- **测速**：沿用 Cloudflare 测速引擎和 64 / 256 MB 数据预算，显示当前测速的汇总和最多 60 个吞吐采样。
+- **本机网络**：显示当前接入类型和 IPv4 地址。打开页面或网络切换时自动读取网关，优先 IPv4，Ping 由用户手动启动。
+
+测量按需启动，切到后台会停止。iPhone 版只在内存中保留当前结果，不写日志。以下章节介绍 macOS 版。Traceroute、MTR、周边 Wi-Fi 扫描及 macOS 系统测速目前仅在桌面版提供。
 
 以下截图均使用合成演示数据，展示波动与交互，不代表真实网络测量或地理归属。
 

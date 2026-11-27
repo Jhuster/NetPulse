@@ -1,0 +1,227 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000028 /* src/NetPulseIOS/NetPulseIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000014 /* src/NetPulseIOS/NetPulseIOSApp.swift */; };
+		000000000000000000000029 /* src/NetPulseIOS/PingMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* src/NetPulseIOS/PingMonitor.swift */; };
+		00000000000000000000002A /* src/NetPulse/SpeedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* src/NetPulse/SpeedStore.swift */; };
+		00000000000000000000002B /* src/NetPulse/SpeedWebEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* src/NetPulse/SpeedWebEngine.swift */; };
+		00000000000000000000002C /* src/NetPulse/SpeedModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* src/NetPulse/SpeedModels.swift */; };
+		00000000000000000000002D /* src/NetPulse/CSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* src/NetPulse/CSV.swift */; };
+		00000000000000000000002E /* src/NetPulse/RouteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001A /* src/NetPulse/RouteModels.swift */; };
+		00000000000000000000002F /* src/NetPulse/Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001B /* src/NetPulse/Models.swift */; };
+		000000000000000000000032 /* assets/speedtest in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001E /* assets/speedtest */; };
+		000000000000000000000033 /* NetPulseIOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001F /* NetPulseIOS.xcassets */; };
+		000000000000000000000034 /* DefaultRoutes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000020 /* DefaultRoutes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000003 /* NetPulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = NetPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000014 /* src/NetPulseIOS/NetPulseIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulseIOS/NetPulseIOSApp.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* src/NetPulseIOS/PingMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulseIOS/PingMonitor.swift; sourceTree = "<group>"; };
+		000000000000000000000016 /* src/NetPulse/SpeedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulse/SpeedStore.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* src/NetPulse/SpeedWebEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulse/SpeedWebEngine.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* src/NetPulse/SpeedModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulse/SpeedModels.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* src/NetPulse/CSV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulse/CSV.swift; sourceTree = "<group>"; };
+		00000000000000000000001A /* src/NetPulse/RouteModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulse/RouteModels.swift; sourceTree = "<group>"; };
+		00000000000000000000001B /* src/NetPulse/Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulse/Models.swift; sourceTree = "<group>"; };
+		00000000000000000000001E /* assets/speedtest */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets/speedtest; sourceTree = "<group>"; };
+		00000000000000000000001F /* NetPulseIOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = assets/NetPulseIOS.xcassets; sourceTree = "<group>"; };
+		000000000000000000000020 /* DefaultRoutes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = src/NetPulseIOS/DefaultRoutes.swift; sourceTree = "<group>"; };
+		000000000000000000000021 /* iOS.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = NetPulse.xcodeproj/iOS.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		000000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000014 /* src/NetPulseIOS/NetPulseIOSApp.swift */,
+				000000000000000000000015 /* src/NetPulseIOS/PingMonitor.swift */,
+				000000000000000000000020 /* DefaultRoutes.swift */,
+				000000000000000000000021 /* iOS.xcconfig */,
+				000000000000000000000016 /* src/NetPulse/SpeedStore.swift */,
+				000000000000000000000017 /* src/NetPulse/SpeedWebEngine.swift */,
+				000000000000000000000018 /* src/NetPulse/SpeedModels.swift */,
+				000000000000000000000019 /* src/NetPulse/CSV.swift */,
+				00000000000000000000001A /* src/NetPulse/RouteModels.swift */,
+				00000000000000000000001B /* src/NetPulse/Models.swift */,
+				00000000000000000000001E /* assets/speedtest */,
+				00000000000000000000001F /* NetPulseIOS.xcassets */,
+				000000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* NetPulse.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000002 /* NetPulse-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000009 /* Build configuration list for PBXNativeTarget "NetPulse-iOS" */;
+			buildPhases = (
+				000000000000000000000006 /* Sources */,
+				000000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "NetPulse-iOS";
+			productName = NetPulse;
+			productReference = 000000000000000000000003 /* NetPulse.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 000000000000000000000008 /* Build configuration list for PBXProject "NetPulse" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000004;
+			productRefGroup = 000000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000002 /* NetPulse-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000032 /* assets/speedtest in Resources */,
+				000000000000000000000033 /* NetPulseIOS.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000028 /* src/NetPulseIOS/NetPulseIOSApp.swift in Sources */,
+				000000000000000000000029 /* src/NetPulseIOS/PingMonitor.swift in Sources */,
+				000000000000000000000034 /* DefaultRoutes.swift in Sources */,
+				00000000000000000000002A /* src/NetPulse/SpeedStore.swift in Sources */,
+				00000000000000000000002B /* src/NetPulse/SpeedWebEngine.swift in Sources */,
+				00000000000000000000002C /* src/NetPulse/SpeedModels.swift in Sources */,
+				00000000000000000000002D /* src/NetPulse/CSV.swift in Sources */,
+				00000000000000000000002E /* src/NetPulse/RouteModels.swift in Sources */,
+				00000000000000000000002F /* src/NetPulse/Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		00000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000021 /* iOS.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "用于按需探测 Wi-Fi 网关或你输入的局域网目标。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.netpulse.ios;
+				PRODUCT_NAME = NetPulse;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000021 /* iOS.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "用于按需探测 Wi-Fi 网关或你输入的局域网目标。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.netpulse.ios;
+				PRODUCT_NAME = NetPulse;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000008 /* Build configuration list for PBXProject "NetPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000A /* Debug */,
+				00000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000009 /* Build configuration list for PBXNativeTarget "NetPulse-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}

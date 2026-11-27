@@ -1,6 +1,6 @@
 const SpeedTest = window.CloudflareSpeedTest;
 
-let engine, session, active = false, scheduled = 0, requests = 0, phase = 'preparing';
+let engine, session, active = false, scheduled = 0, requests = 0, phase = 'preparing', sampleLimit = 1000;
 const controllers = new Set();
 const originalFetch = window.fetch.bind(window);
 const emit = (event, extra = {}) => {
@@ -12,8 +12,9 @@ const snapshot = () => {
   const summary = Object.fromEntries(Object.entries(engine.results.getSummary()).map(([k, v]) => [k, finite(v)]));
   const points = ['download', 'upload'].flatMap(kind => {
     const values = kind === 'download' ? engine.results.getDownloadBandwidthPoints() : engine.results.getUploadBandwidthPoints();
-    return values.map((p, i) => ({id: `${kind}-${i}`, kind, bps: finite(p.bps), duration: finite(p.duration), date: new Date(p.measTime).toISOString()}));
-  }).filter(p => p.bps !== null).slice(-1000);
+    const offset = Math.max(0, values.length - sampleLimit);
+    return values.slice(offset).map((p, i) => ({id: `${kind}-${offset + i}`, kind, bps: finite(p.bps), duration: finite(p.duration), date: new Date(p.measTime).toISOString()}));
+  }).filter(p => p.bps !== null).slice(-sampleLimit);
   return {summary, points};
 };
 const stop = () => {
@@ -24,6 +25,7 @@ const stop = () => {
 };
 window.netpulse = {
   start(config) {
+    sampleLimit = config.sampleLimit ?? 1000;
     stop(); session = config.session; scheduled = 0; requests = 0; active = true;
     window.fetch = async (input, init = {}) => {
       const url = new URL(typeof input === 'string' ? input : input.url);
